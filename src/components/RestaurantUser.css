@@ -1,0 +1,344 @@
+/* RestaurantUser.css */
+
+/* General Styles */
+.restaurant-user-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Keep this to center items horizontally */
+  justify-content: flex-start; /* Align items to the top */
+  width: 990px; /* Set a fixed width for the box */
+  height: 900px; /* Set a fixed height for the box */
+  padding-top: 20px; /* Adjust padding as needed */
+  margin-top: 40px;
+  margin-left: auto; /* Center horizontally */
+  margin-right: auto; /* Center horizontally */
+  margin-bottom: 40px;
+  background-color: #e9edec;
+  text-align: center;
+  position: relative; /* Ensure we can position the border effect */
+  animation: lightningEffect 2s infinite; /* Apply the animation */
+  border-radius: 10px; /* Add some rounding to the corners */
+}
+
+/* Keyframes for the Lightning Effect */
+@keyframes lightningEffect {
+  66% {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1), 0 0 10px rgba(211, 84, 0, 0.5); /* Burnt orange glow */
+  }
+  100% {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1), 0 0 20px rgba(2, 114, 107, 0.5); /* Bright cyan glow */
+  }
+}
+.element {
+  animation: lightningEffect 49s infinite; /* Set duration to 6s for slower effect */
+}
+
+/* Headings and Paragraph */
+.restaurant-user-container h1 {
+  font-size: 2rem; /* Adjusted font size */
+  margin-bottom: 10px; /* Adjusted margin */
+  color: #09a389;
+  font-weight: bold;
+  box-shadow: #d35400;
+}
+
+.restaurant-user-container p {
+  font-size: 1rem; /* Adjusted font size */
+  color: #000000;
+  margin: 0;
+}
+.button-row {
+  display: flex;
+  align-items: center; /* Center items vertically */
+  justify-content: center; /* Center buttons in the row */
+  gap: 10px; /* Space between elements */
+  margin-top: 20px; /* Space above the button row */
+}
+/* Button Styles */
+.menu-button,
+.view-cart-button,
+.ok-button {
+  padding: 10px 20px; /* Add padding for better button size */
+  background-color: #c0e0e0;
+  border: 2px solid #d35400;
+  font-weight: bold;
+  border-radius: 12px; /* Rounded corners */
+  cursor: pointer; /* Change cursor on hover */
+  transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.menu-button:hover,
+.view-cart-button:hover,
+.ok-button:hover {
+  background-color: #d35400; /* Darker shade on hover */
+  color: white;
+  transform: translateY(-4px);
+}
+.cart-item {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center; /* Align items vertically */
+}
+
+.cart-items {
+  margin-top: 20px;
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(88, 176, 190, 0.1);
+}
+.dish-item .cartb {
+  background-color: #d9e8e8;
+  border: 2px solid #d35400;
+  margin-top: 15px;
+}
+.dish-item .cartb:hover {
+  background-color: #d35400;
+  color: #fff;
+  border: 2px solid black;
+}
+
+.cart-items h2 {
+  font-size: 1.8rem;
+  color: black;
+  margin-bottom: 15px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 2px solid #d35400;
+}
+
+.cart-item h3 {
+  font-size: 1.2rem;
+  color: #000000;
+  flex: 1;
+  margin-right: 7px;
+}
+
+.cart-item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.quantity-control button {
+  padding: 5px 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: balck;
+  background-color: #d9e8e8;
+  border: 2px solid #d35400;
+  margin-left: 9px;
+  margin-right: 9px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quantity-control button:hover {
+  background-color: #c0e0e0;
+}
+
+.quantity-control span {
+  font-size: 1rem;
+  color: #000000;
+}
+.delete-button {
+  background: none;
+  border: 2px solid #d35400;
+  margin-left: 3px;
+  font-size: 20px;
+  cursor: pointer;
+}
+.delete-button:hover {
+  background-color: #c0e0e0;
+}
+.order-more-message {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #d35400; /* Choose a color that matches the theme */
+}
+.confirm-order-button {
+  margin-left: 400px;
+  margin-top: 5px;
+  background-color: #d9e8e8;
+  border: 2px solid #d35400;
+}
+.confirm-order-button:hover {
+  background-color: #c0e0e0;
+}
+/* Dish List Styling */
+.dish-listt {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+  margin-left: 8px;
+  width: 97%;
+
+  /* max-width: 1200px; hhhhhhhhhhhhhhhh
+  box-sizing: border-box;
+  padding: 0 10px; */
+}
+
+/* Dish Item */
+.dish-item {
+  background-color: #ccd5d5;
+  border: 2px solid #d35400;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Dish Item Image */
+.dish-item img {
+  width: 75%;
+  height: 150px; /* Set a fixed height for images */
+  border-radius: 10px;
+  /* object-fit: cover; hhhhhhh
+  border-radius: 10px;
+  margin-bottom: 10px;  */
+}
+
+.name {
+  font-family: fantasy; /* Apply sans-serif fonts */
+  font-size: 1.8rem; /* Larger font size for prominence */
+  color: #000000; /* Deep blue-gray for sophistication */
+  font-weight: bold;
+  margin-top: 9px;
+}
+
+/* Responsive Design for Tablets */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .restaurant-user-container {
+    width: 350px; /* Slightly larger for tablets */
+    height: 220px; /* Slightly larger for tablets */
+    padding: 25px; /* Adjust padding */
+  }
+
+  .restaurant-user-container h1 {
+    font-size: 1.8rem; /* Adjusted font size for tablets */
+  }
+
+  .restaurant-user-container p {
+    font-size: 1.1rem; /* Adjusted font size for tablets */
+  }
+}
+
+/* Responsive Design for Mobile Phones */
+@media (max-width: 767px) {
+  .restaurant-user-container {
+    width: 80%; /* Responsive width for mobile */
+    height: auto; /* Auto height for flexibility */
+    padding: 15px;
+  }
+
+  .restaurant-user-container h1 {
+    font-size: 1.5rem;
+  }
+
+  .restaurant-user-container p {
+    font-size: 0.9rem;
+  }
+  .button-row {
+    flex-direction: column; /* Stack buttons vertically */
+    gap: 15px; /* Adjust spacing between buttons */
+  }
+
+  .menu-button,
+  .view-cart-button,
+  .ok-button {
+    width: 100%; /* Make buttons take full width */
+    padding: 10px; /* Adjust padding for a better fit */
+    font-size: 1rem; /* Adjust font size for readability */
+  }
+
+  .quantity-control {
+    flex-direction: column; /* Stack quantity controls vertically */
+    align-items: stretch; /* Stretch buttons to match input width */
+    gap: 10px; /* Add spacing between elements */
+  }
+
+  .quantity-control button {
+    width: 100%; /* Ensure buttons are responsive */
+    padding: 8px;
+  }
+
+  .quantity-control span {
+    text-align: center; /* Center quantity text */
+    font-size: 0.9rem; /* Adjust font size */
+  }
+
+  .confirm-order-button {
+    width: 100%; /* Full width for smaller screens */
+    margin-left: 0; /* Reset margin */
+    margin-top: 10px;
+  }
+
+  .cart-items {
+    width: 100%; /* Ensure the cart items section is responsive */
+    padding: 10px; /* Adjust padding for smaller screens */
+  }
+
+  .cart-item img {
+    width: 60px; /* Smaller image size */
+    height: 60px; /* Match the width */
+  }
+  .menu-button,
+  .view-cart-button,
+  .ok-button {
+    width: 100%; /* Full-width buttons for better usability on small screens */
+    text-align: center;
+  }
+
+  .cart-item img {
+    width: 60px; /* Adjusted size for mobile */
+    height: 60px;
+  }
+
+  .cart-item h3 {
+    font-size: 1rem; /* Adjusted font size for mobile */
+  }
+
+  .quantity-control span {
+    font-size: 0.9rem; /* Smaller font size for mobile */
+  }
+
+  .dish-listt {
+    grid-template-columns: repeat(
+      auto-fill,
+      minmax(150px, 1fr)
+    ); /* Smaller columns for mobile */
+    gap: 15px; /* Adjusted spacing */
+  }
+
+  .dish-item img {
+    height: 120px; /* Adjusted image height for mobile */
+  }
+
+  .name {
+    font-size: 1.5rem; /* Adjusted font size for mobile */
+  }
+
+  .confirm-order-button {
+    margin-left: 0; /* Center align on mobile */
+    width: 100%; /* Full-width button for better accessibility */
+    text-align: center;
+  }
+}
